@@ -43,6 +43,7 @@ class Player(CircleShape):
         # Create new Shot at current Player position
         s = Shot(self.position.x, self.position.y)
         s.velocity = pygame.Vector2(0, 1).rotate(self.rotation) * PLAYER_SHOOT_SPEED
+        Shot.containers[0].add(s)
 
     def update(self, dt: float):
         # Decrease shot cooldown
