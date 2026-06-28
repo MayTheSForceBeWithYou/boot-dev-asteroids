@@ -8,4 +8,7 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Game files
+game_events.jsonl
 game_state.jsonl
